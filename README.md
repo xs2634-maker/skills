@@ -56,6 +56,7 @@ You can also run the script yourself:
 - Release year comes from the article's "YYYY films" category, else the infobox, else the year the article was created.
 - It reads the current article and the revision history only, not talk pages or editors' histories.
 - Stance coding is yours to do: the plugin finds the sentences, you decide.
+- The prose layer counts any article text outside categories and citations, including tables, the infobox and image captions. label_sentences.csv lists prose sentences only, so a prose date with no sentences usually means the label sits in a table or caption. Open the diff before you cite it.
 
 ## License
 
