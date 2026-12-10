@@ -1,0 +1,21 @@
+{
+  "name": "wiki-label-trace",
+  "version": "0.1.1",
+  "description": "Trace when and how a label (default: feminist) entered Wikipedia articles: the exact edit for categories, prose and citation titles, the label sentences for stance coding, reception sources by kind, and two charts.",
+  "author": {
+    "name": "Xinyu (Eva) Sun"
+  },
+  "license": "MIT",
+  "keywords": [
+    "wikipedia",
+    "media studies",
+    "film",
+    "revision history",
+    "labels",
+    "stance"
+  ],
+  "skills": [
+    "./skills/trace-label"
+  ],
+  "repository": "https://github.com/xs2634-maker/skills"
+}

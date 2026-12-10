@@ -1,0 +1,13 @@
+{
+  "name": "xs2634-maker-plugins",
+  "owner": {
+    "name": "Xinyu (Eva) Sun"
+  },
+  "plugins": [
+    {
+      "name": "wiki-label-trace",
+      "description": "Trace when and how a label (default: feminist) entered Wikipedia articles: the exact edit for categories, prose and citation titles, the label sentences for stance coding, reception sources by kind, and two charts.",
+      "source": "./plugins/wiki-label-trace"
+    }
+  ]
+}
