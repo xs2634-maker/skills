@@ -9,5 +9,6 @@
       "description": "Trace when and how a label (default: feminist) entered Wikipedia articles: the exact edit for categories, prose and citation titles, the label sentences for stance coding, reception sources by kind, and two charts.",
       "source": "./plugins/wiki-label-trace"
     }
-  ]
+  ],
+  "description": "Claude plugins for media studies research by Xinyu (Eva) Sun, starting with wiki-label-trace: when and how a label entered Wikipedia articles."
 }
