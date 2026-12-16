@@ -1,7 +1,7 @@
 {
   "name": "wiki-label-trace",
-  "version": "0.1.1",
-  "description": "Trace when and how a label (default: feminist) entered Wikipedia articles: the exact edit for categories, prose and citation titles, the label sentences for stance coding, reception sources by kind, and two charts.",
+  "version": "0.1.2",
+  "description": "Trace when and how a label (default: feminist) entered Wikipedia articles: the exact edit for categories, prose and citation titles, every later addition and removal (--full), the label sentences for stance coding, reception sources by kind, and charts.",
   "author": {
     "name": "Xinyu (Eva) Sun"
   },
